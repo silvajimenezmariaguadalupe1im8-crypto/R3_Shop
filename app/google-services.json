@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "324081406684",
+    "firebase_url": "https://r3shop-bd-default-rtdb.firebaseio.com",
+    "project_id": "r3shop-bd",
+    "storage_bucket": "r3shop-bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324081406684:android:44d1a9d75d9efb2e321a19",
+        "android_client_info": {
+          "package_name": "com.example.r3_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-kbboV6xKwQJ2e72yKIDIj4RbtcZykMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
