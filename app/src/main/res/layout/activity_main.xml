@@ -82,7 +82,7 @@
                     android:padding="4dp">
 
                     <TextView
-                        android:id="@+id/btnTabLogin"
+                        android:id="@+id/sesion"
                         android:layout_width="0dp"
                         android:layout_height="match_parent"
                         android:layout_weight="1"
@@ -93,7 +93,7 @@
                         android:background="@drawable/inicarregistroop" />
 
                     <TextView
-                        android:id="@+id/btnTabRegistro"
+                        android:id="@+id/registro"
                         android:layout_width="0dp"
                         android:layout_height="match_parent"
                         android:layout_weight="1"
@@ -186,7 +186,7 @@
                     android:textSize="14sp" />
 
                 <TextView
-                    android:id="@+id/tvErrorPassword"
+                    android:id="@+id/tvErrorContrasena"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
