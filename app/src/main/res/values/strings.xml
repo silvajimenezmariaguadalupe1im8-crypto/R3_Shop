@@ -2,5 +2,19 @@
     <string name="app_name">R3_Shop</string>
     <string name="txt1">Regístrate/\nInicia Sesión</string>
     <string name="txt2">Compra y vende\nproductos escolares</string>
+    <string name="txt3">Iniciar sesión</string>
+    <string name="txt4">Crear cuenta</string>
+    <string name="txt5">Número de boleta</string>
+    <string name="txt6">Ej. 2025000127</string>
+    <string name="txt7">* Número de boleta incorrecto</string>
+    <string name="txt8">Nombre completo (nombre real)</string>
+    <string name="txt9">Tu nombre completo</string>
+    <string name="txt10">Contraseña</string>
+    <string name="txt11">Mínimo 6 caracteres</string>
+    <string name="txt12">* Contraseña incorrecta</string>
+    <string name="txt13">Confirmar contraseña</string>
+    <string name="txt14">Repite tu contraseña</string>
+    <string name="txt15">He leído y acepto los términos y condiciones</string>
+    <string name="txt16">Confirmar</string>
 
 </resources>
