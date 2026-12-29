@@ -17,5 +17,10 @@
     <string name="txt15">He leído y acepto los términos y condiciones</string>
     <string name="txt16">Confirmar</string>
     <string name="txt17">Hola,\n¿Qué comprarás hoy?</string>
+    <string name="txt18">Buscar libretas, hojas...</string>
+    <string name="txt19">Contabilidad</string>
+    <string name="txt20">Hojas</string>
+    <string name="txt21">Lápices/Plumas</string>
+    <string name="txt22">Cuadernos</string>
 
 </resources>
