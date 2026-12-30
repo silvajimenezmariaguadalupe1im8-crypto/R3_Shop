@@ -151,6 +151,9 @@
             android:clipToPadding="false"
             tools:itemCount="6"
             android:paddingHorizontal="12dp" />
+
+
+
     </LinearLayout>
 
     <LinearLayout
@@ -171,21 +174,21 @@
 
         <ImageButton
             android:id="@+id/btnNavCrear"
-            android:layout_width="5dp"
-            android:layout_height="5dp"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_marginStart="-35dp"
             android:layout_weight="1"
-            android:src="@drawable/crear"
-            app:tint="#181818" />
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/crear"/>
 
         <ImageButton
             android:id="@+id/btnNavInicio"
-            android:layout_width="0dp"
-            android:layout_height="44dp"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="-50dp"
             android:layout_weight="1"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="Inicio"
-            android:src="@android:drawable/ic_menu_myplaces"
-            app:tint="#4BA856" />
+            android:src="@drawable/casa"/>
 
         <ImageButton
             android:id="@+id/btnNavCompras"
@@ -193,9 +196,7 @@
             android:layout_height="44dp"
             android:layout_weight="1"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="Compras"
-            android:src="@android:drawable/ic_menu_agenda"
-            app:tint="#181818" />
+            android:src="@drawable/comprar"/>
 
         <ImageButton
             android:id="@+id/btnNavPerfil"
@@ -203,9 +204,7 @@
             android:layout_height="44dp"
             android:layout_weight="1"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="Perfil"
-            android:src="@android:drawable/ic_menu_info_details"
-            app:tint="#181818" />
+            android:src="@drawable/usuario"/>
     </LinearLayout>
 
 
