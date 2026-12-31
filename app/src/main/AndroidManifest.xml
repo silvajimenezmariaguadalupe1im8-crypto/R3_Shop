@@ -14,6 +14,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.R3_Shop">
         <activity
+            android:name=".Vista_producto"
+            android:exported="false" />
+        <activity
             android:name=".Pantalla_Inicio"
             android:exported="true" />
         <activity
