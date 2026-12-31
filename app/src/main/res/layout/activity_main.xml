@@ -69,6 +69,7 @@
                 android:layout_height="wrap_content"
                 android:background="@drawable/fondo_cuadrado"
                 android:orientation="vertical"
+                android:layout_marginTop="20dp"
                 android:padding="20dp">
 
 
